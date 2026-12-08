@@ -1,14 +1,14 @@
-# Survival Database Assistant Terms of Service
+# Jeracraft Staff Recruiter Terms of Service
 
 Last updated: June 18, 2026
 
-These Terms of Service describe the rules for using Survival Database Assistant, a Discord recruitment bot used by the Jeracraft staff team to process volunteer staff applications.
+These Terms of Service describe the rules for using Jeracraft Staff Recruiter, a Discord recruitment bot used by the Jeracraft staff team to process volunteer staff applications.
 
 This document is a practical operating policy for the bot and is not legal advice.
 
 ## 1. What the bot does
 
-Survival Database Assistant helps the Jeracraft staff team:
+Jeracraft Staff Recruiter helps the Jeracraft staff team:
 
 - Import staff applications from a connected Google Sheet.
 - Create Discord forum review threads for applications.
