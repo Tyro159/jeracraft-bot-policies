@@ -1,8 +1,8 @@
-# Survival Database Assistant Privacy Policy
+# Jeracraft Staff Recruiter Privacy Policy
 
 Last updated: June 18, 2026
 
-This Privacy Policy explains how Survival Database Assistant, a Discord recruitment bot used by the Jeracraft staff team, collects, uses, stores, and deletes application-related data.
+This Privacy Policy explains how Jeracraft Staff Recruiter, a Discord recruitment bot used by the Jeracraft staff team, collects, uses, stores, and deletes application-related data.
 
 This document is a practical operating policy for the bot and is not legal advice.
 
